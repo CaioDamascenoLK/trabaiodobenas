@@ -1,0 +1,11 @@
+CREATE DATABASE IF NOT EXISTS ecommerce21b;
+USE ecommerce21b;
+
+CREATE TABLE clientes (
+    id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(100) NOT NULL,
+    email VARCHAR(100) NOT NULL,
+    telefone VARCHAR(20),
+    endereco VARCHAR(150),
+    data_cadastro TIMESTAMP DEFAULT CURRENT_TIMESTAMP
+);

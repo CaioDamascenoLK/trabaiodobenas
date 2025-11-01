@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>JukaStore | Cadastrar Cliente</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #11111F;
+      color: #FFFFFF;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+    }
+
+    h1 {
+      color: #4ED738;
+      margin-bottom: 20px;
+      font-size: 2rem;
+      letter-spacing: 1px;
+    }
+
+    form {
+      background-color: #1a1a2b;
+      padding: 30px;
+      border-radius: 15px;
+      width: 100%;
+      max-width: 400px;
+      box-shadow: 0 0 15px rgba(78, 215, 56, 0.2);
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    input {
+      padding: 12px;
+      border-radius: 8px;
+      border: 1px solid #333;
+      background-color: #22223A;
+      color: #fff;
+      outline: none;
+      transition: border 0.2s ease;
+    }
+
+    input:focus {
+      border: 1px solid #4ED738;
+    }
+
+    button {
+      padding: 12px;
+      background-color: #4ED738;
+      color: #11111F;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+      font-size: 1rem;
+      transition: 0.3s ease;
+    }
+
+    button:hover {
+      background-color: #3fb12f;
+    }
+
+    footer {
+      position: absolute;
+      bottom: 10px;
+      font-size: 0.9rem;
+      color: #777;
+    }
+  </style>
+</head>
+<body>
+  <h1>Cadastro de Clientes - JukaStore</h1>
+
+  <form id="formCliente">
+    <input type="text" id="nome" placeholder="Nome Completo" required>
+    <input type="email" id="email" placeholder="E-mail" required>
+    <input type="text" id="telefone" placeholder="Telefone">
+    <input type="text" id="endereco" placeholder="Endereço">
+    <button type="submit">Cadastrar</button>
+  </form>
+
+  <footer>© 2025 JukaStore - Todos os direitos reservados</footer>
+
+  <script src="criaCliente.js"></script>
+</body>
+</html>
